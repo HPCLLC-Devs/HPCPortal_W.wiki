@@ -1,12 +1,10 @@
 # DEVELOPMENT STANDARDS
-
-https://github.com/HPCLLC-Devs/HPCPortal/issues/429
+Standard to be implemented during development, to ensure feature and design consistency. The [Readme.md](https://github.com/HPCLLC-Devs/HPCPortal/blob/main/README.md) file can be used as reference pointing to this issue .
 
 ## Case (camel-pascal)
-* Front end > camel case
-* Backend > pascal case
-
-Standard to be implemented during development, to ensure feature and design consistency. The [Readme.md](https://github.com/HPCLLC-Devs/HPCPortal/blob/main/README.md) file can be used as reference pointing to this issue .
+The standard conventions for naming variables, functions, and other identifiers.
+* Front-end Development: Use camelCase for variable and function names.
+* Back-end Development: Use PascalCase for class names and constants.
 
 ## SEARCH AND INPUT BOXES 
 - Uniform search functionality. https://github.com/HPCLLC-Devs/HPCPortal/issues/401
