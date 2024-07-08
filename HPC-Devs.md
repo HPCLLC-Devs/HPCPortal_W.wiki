@@ -3,7 +3,7 @@ Standard to be implemented during development, to ensure feature and design cons
 
 ## Case (camel, pascal, kebab)
 The standard conventions for naming variables, functions, and other identifiers.
-* Angular - Front-end Development: Use camelCase.
+* Angular - Front-end Development: Use camelCase (Used for class names, properties, and methods).
 * Angular - Naming files and folders: kebab-case.
 * C# ASP.NET - Back-end Development: Use PascalCase.
 
