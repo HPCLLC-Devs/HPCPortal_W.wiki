@@ -1,7 +1,7 @@
 # DEVELOPMENT STANDARDS
 Standard to be implemented during development, to ensure feature and design consistency. The [Readme.md](https://github.com/HPCLLC-Devs/HPCPortal/blob/main/README.md) file can be used as reference pointing to this issue .
 
-## Case (camel-pascal)
+## Case (camel, pascal, kebab)
 The standard conventions for naming variables, functions, and other identifiers.
 * Angular - Front-end Development: Use camelCase.
 * Angular - Naming files and folders: kebab-case.
