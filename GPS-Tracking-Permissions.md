@@ -1,4 +1,4 @@
-iOS instructions on how to enable location service on iPhone
+# iOS instructions: How to enable location service on iPhone
 
 Safari Services:
 ![GPS-Tracking_Location_Permissions_iOS_Settings_SafariWebsites](https://github.com/user-attachments/assets/aa15efce-b187-496c-b91c-f3fd5b3de954)
