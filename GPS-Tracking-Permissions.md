@@ -6,3 +6,11 @@ Safari Services:
 
 Safari Browser:
 ![GPS-Tracking_Location_Permissions_iOS_Safari](https://github.com/user-attachments/assets/7089cef2-d8a4-4b00-b587-4b896de88323)
+
+# Android: drafting
+
+Instructions to enable Location service on Android devices
+
+# Windows: drafting
+
+Instructions to enable Location service on Windows devices.
