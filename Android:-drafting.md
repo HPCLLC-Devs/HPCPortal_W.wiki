@@ -1,0 +1,1 @@
+Instructions to enable Location service on Android devices
