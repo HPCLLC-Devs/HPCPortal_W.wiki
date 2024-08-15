@@ -8,7 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/9a1f9f7f-91bf-412d-b656-06c316e085a0)
 
-# Chrome Installation
+# Android Chrome Installation
 
 * From Chrome > go to `https://app.hpcllc.com/`
 * Click `...` Settings >` Add to Home Screen`
