@@ -16,6 +16,8 @@
 * Start the app > tap app icon from the Home screen
 * To uninstall: tap-hold the app icon > then select `uninstall` 
 
+![PWA_App_Installation_Chrome_edit](https://github.com/user-attachments/assets/4b1bed31-c64c-47ff-b24c-9a07678d2513)
+
 # Windows Installation
 
 * Open Chrome > go to `https://app.hpcllc.com/`
@@ -24,5 +26,3 @@
 * Start the app by clicking the app icon from the desktop or from the Windows Start Menu
 * To uninstall: Start the app, then go to Settings > Uninstall App
 (Windows app uninstallation is done directly within the installed app, not from the browser)
-
-![PWA_App_Installation_Chrome_edit](https://github.com/user-attachments/assets/4b1bed31-c64c-47ff-b24c-9a07678d2513)
