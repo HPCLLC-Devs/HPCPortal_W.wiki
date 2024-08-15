@@ -26,3 +26,5 @@
 * Start the app by clicking the app icon from the desktop or from the Windows Start Menu
 * To uninstall: Start the app, then go to Settings > Uninstall App
 (Windows app uninstallation is done directly within the installed app, not from the browser)
+
+![image](https://github.com/user-attachments/assets/b3f592ff-56de-407c-92d7-e495d549c629)
