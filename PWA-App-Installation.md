@@ -28,3 +28,13 @@
 (Windows app uninstallation is done directly within the installed app, not from the browser)
 
 ![image](https://github.com/user-attachments/assets/b3f592ff-56de-407c-92d7-e495d549c629)
+
+***
+
+# App icons Beta vs Live
+* Live icon:
+> ![image](https://github.com/user-attachments/assets/7dea7611-4a48-424e-80ff-39dc65388104)
+
+* Beta icon:
+> ![image](https://github.com/user-attachments/assets/d37bbca8-3ca7-43aa-8410-4d9f333eefe1)
+
