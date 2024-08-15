@@ -21,7 +21,7 @@
 # Windows Installation
 
 * Open Chrome > go to `https://app.hpcllc.com/`
-* Click the Install icon on the browser address bar
+* Click the `Install` icon on the browser address bar
 * Confirm installation
 * Start the app by clicking the app icon from the desktop or from the Windows Start Menu
 * To uninstall: Start the app, then go to Settings > Uninstall App
