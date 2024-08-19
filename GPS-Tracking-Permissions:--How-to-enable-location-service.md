@@ -13,4 +13,9 @@ Drafting Instructions to enable Location service on Android devices
 
 # Windows:
 
-Drafting Instructions to enable Location service on Windows devices.
+Instructions to enable Location service on Windows devices.
+1) Browser Location Settings > Enable
+2) Windows Settings
+Start Menu > Location Privacy > Enable both location services (see screenshot)
+![image](https://github.com/user-attachments/assets/83989659-9318-4c9b-bada-3ff64723a349)
+
