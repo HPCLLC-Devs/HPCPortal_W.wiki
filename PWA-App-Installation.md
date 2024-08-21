@@ -32,7 +32,7 @@
 ***
 
 # Amazon Kindles (FireOS)
-Install Google Chrome browser, then follow the same steps for [Android](https://github.com/HPCLLC-Devs/HPCPortal_W/wiki/PWA-App-Installation#android-installation) .
+Install Google Chrome browser, then follow the same steps for [Android Installation](https://github.com/HPCLLC-Devs/HPCPortal_W/wiki/PWA-App-Installation#android-installation) .
 
 # App icons Beta vs Live
 * Live icon:
