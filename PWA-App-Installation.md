@@ -31,6 +31,9 @@
 
 ***
 
+# Amazon Kindles (FireOS)
+Install Google Chrome browser, then follow the same Android steps.
+
 # App icons Beta vs Live
 * Live icon:
 > ![image](https://github.com/user-attachments/assets/7dea7611-4a48-424e-80ff-39dc65388104)
