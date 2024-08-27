@@ -1,4 +1,4 @@
-# Column Editing Documentation
+# Column Editing Documentation by @FarisRizvanovic
 
 ## Contents:
 1. [Open Dialog Directive]([Link](https://github.com/HPCLLC-Devs/HPCPortal_W/wiki/NGX-Table-Template-%E2%80%90-Integrating-Customizable-Columns-in-Modular-Tables))
