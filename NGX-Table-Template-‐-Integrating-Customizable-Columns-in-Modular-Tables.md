@@ -1,8 +1,8 @@
 # Column Editing Documentation
 
 ## Contents:
-1. [Open Dialog Directive](#open-dialog-directive)
-2. [Column Visibility Directive](#column-visibility-directive)
+1. [Open Dialog Directive]()
+2. [Column Visibility Directive]()
 
 This documentation explains how to use the Open Dialog Directive and Column Visibility Directive in your Angular application. These directives are designed to work together, enabling column visibility management and column editing in an ngx-datatable.
 
