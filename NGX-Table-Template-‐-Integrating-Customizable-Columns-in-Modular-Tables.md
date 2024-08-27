@@ -1,8 +1,8 @@
 # Column Editing Documentation
 
 ## Contents:
-1. [Open Dialog Directive](https://github.com/HPCLLC-Devs/HPCPortal_W/wiki/NGX-Table-Template-%E2%80%90-Integrating-Customizable-Columns-in-Modular-Tables)
-2. [Column Visibility Directive](https://github.com/HPCLLC-Devs/HPCPortal_W/wiki/NGX-Table-Template-%E2%80%90-Integrating-Customizable-Columns-in-Modular-Tables)
+1. [Open Dialog Directive]([Link](https://github.com/HPCLLC-Devs/HPCPortal_W/wiki/NGX-Table-Template-%E2%80%90-Integrating-Customizable-Columns-in-Modular-Tables))
+2. [Column Visibility Directive]([Link](https://github.com/HPCLLC-Devs/HPCPortal_W/wiki/NGX-Table-Template-%E2%80%90-Integrating-Customizable-Columns-in-Modular-Tables))
 
 This documentation explains how to use the Open Dialog Directive and Column Visibility Directive in your Angular application. These directives are designed to work together, enabling column visibility management and column editing in an ngx-datatable.
 
