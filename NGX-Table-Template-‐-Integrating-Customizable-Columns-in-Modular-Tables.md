@@ -21,3 +21,63 @@ The Open Dialog Directive handles the opening of a dialog where users can edit t
 
 #### 3. Host Listener:
 - The directive listens for click events on the host element, which opens the column edit dialog.
+
+```
+<div *ngIf="isAdmin" class="flex items-center justify-center">
+    <svg-icon
+        tuiHint="Edit columns"
+        appOpenColumnEditDialog
+        [appOpenColumnEditDialogColumns]="columns"
+        [appOpenColumnEditDialogTableName]="tableName"
+        (onChange)="randomColumnNumber = $event"
+        [svgClass]="'h-5 w-5 cursor-pointer'"
+        src="assets/icons/outline/settings.svg">
+    </svg-icon>
+</div>
+
+```
+
+```
+columns = [
+    'Category',
+    'Barcode',
+    'Employee',
+    'Badge',
+    'Scan Date',
+    'Scan Time',
+    'Coordinator',
+    'Site',
+    'Status',
+    'Actions',
+];
+
+tableName = 'externalScannerTableColumns';
+randomColumnNumber = 0;
+
+```
+
+### Implementation Details
+
+- The directive checks if the column settings are available in local storage (this might be later changed to be saved in our database). If not, it saves the current column settings.
+
+- When the host element is clicked, a dialog is opened where users can select which columns to display. After closing the dialog, a change event is emitted to update the view.
+
+## 2. Column Visibility Directive
+
+The Column Visibility Directive controls the visibility of table columns based on the user's preferences stored in local storage.
+
+### Usage
+
+#### 1. Input Properties:
+- `@Input() appColumnVisibility`: An object with the following properties:
+  - `columnName`: The name of the column (e.g., 'Category').
+  - `tableName`: The name of the table, used to retrieve visibility settings from local storage.
+  - `randomNumber`: A random number to trigger change detection when the settings are updated.
+
+#### 2. Directive Logic:
+- The directive checks if the specified column name is included in the saved column settings for the given table.
+- If the column is visible (exists in the stored settings), the directive renders its associated content; otherwise, the content is not rendered.
+
+### Example
+
+
