@@ -79,5 +79,33 @@ The Column Visibility Directive controls the visibility of table columns based o
 - If the column is visible (exists in the stored settings), the directive renders its associated content; otherwise, the content is not rendered.
 
 ### Example
+```
+<ngx-datatable-column
+  *appColumnVisibility="{
+    columnName: 'Barcode',
+    tableName: tableName,
+    randomNumber: randomColumnNumber
+  }"
+  name="Barcode"
+  [minWidth]="100"
+  prop="value">
+  <ng-template let-value="value" ngx-datatable-cell-template>
+    <div
+      class="custom-label flex min-h-[21px] w-full dark:text-white lg:text-left"
+      data-label="Barcode">
+      {{ value }}
+    </div>
+  </ng-template>
+</ngx-datatable-column>
+```
+
+### Note on randomNumber
+
+The `randomNumber` input in the `appColumnVisibility` directive is used to force change detection when the columns are updated. If anyone has suggestions on improving or avoiding this approach, feel free to explore alternatives.
+
+### Conclusion
+
+These directives allow for a flexible and dynamic approach to managing table columns in an Angular application. The `OpenDialogDirective` facilitates user interaction for column selection, while the `ColumnVisibilityDirective` ensures that the table only displays the columns as per the user's preference.
+
 
 
