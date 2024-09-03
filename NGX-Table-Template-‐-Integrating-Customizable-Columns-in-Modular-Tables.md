@@ -22,8 +22,11 @@ The Open Dialog Directive handles the opening of a dialog where users can edit t
 #### 3. Host Listener:
 - The directive listens for click events on the host element, which opens the column edit dialog.
 
+#### 4. Visibility Modifier: 
+- When controlling the visibility of elements based on user roles, it's important to use [ngClass]="{ hidden: !isAdmin }" instead of *ngIf. The reason for this is that using *ngIf prevents the directive's OnInit lifecycle hook from executing. As a result, the default columns for non-admin users, which are set during OnInit, will not be loaded since all columns are selected by default in this lifecycle hook.
+
 ```
-<div *ngIf="isAdmin" class="flex items-center justify-center">
+<div [ngClass]="{ hidden: !isAdmin }" class="flex items-center justify-center">
     <svg-icon
         tuiHint="Edit columns"
         appOpenColumnEditDialog
