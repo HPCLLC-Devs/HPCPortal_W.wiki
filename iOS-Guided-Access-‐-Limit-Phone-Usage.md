@@ -1,3 +1,4 @@
 # How to enable Guided Access on iPhones or iOS
 
-![iPhone-iOS-Guided-Access-Instructions-01](https://github.com/user-attachments/assets/65d90151-3d1e-4edd-86de-73fe2772146a)
+![image](https://github.com/user-attachments/assets/af85a6e7-4582-49f1-b194-8fe364275008)
+
